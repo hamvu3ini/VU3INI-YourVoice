@@ -1,0 +1,31 @@
+﻿Terms of Use & End-User Liability Disclosure
+
+1. Personal & Non-Commercial Use Only
+VU3INI YourVoice is provided for personal, educational and non-commercial research use. Commercial redistribution, resale, or use as part of a paid service or service-bureau deployment is not permitted under these Terms. The default VoiceStudio/OmniVoice speech model weights are themselves licensed for non-commercial use only (CC BY-NC); check the licence of every model before any other use.
+
+2. Sole User Responsibility & Consent
+You assume full legal, ethical, civil and criminal responsibility for all audio, voice data, text, media, inputs and outputs that you process or generate with this software. You warrant that you hold explicit consent and all lawful rights for every voice and every recording you use, and that you will not use the software for impersonation, fraud, deception, defamation, harassment, non-consensual content, or any act that violates applicable law, including the Information Technology Act, 2000 (India), copyright law, and privacy and data-protection regulations. Synthetic speech must not be presented as a real person's genuine speech without that person's consent.
+
+3. Disclaimer of Warranty
+The software is provided "AS IS" and "AS AVAILABLE", without warranty of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose, accuracy and non-infringement.
+
+4. Limitation of Liability
+To the maximum extent permitted by law, the developer (Sasanka Boruah — VU3INI) and the upstream authors shall not be liable for any misuse of the software, loss of data, or any direct, indirect, incidental, special or consequential damages arising from its use or inability to use it.
+
+5. Open-Source Components
+This package bundles open-source software, including the VoiceStudio application (https://github.com/debpalash/VoiceStudio) licensed under the GNU Affero General Public License v3.0, together with libraries and models under their own licences (see Help › About › Credits). The complete corresponding source code of the bundled VoiceStudio version is included in the installation folder. Nothing in these Terms limits any right that those licences grant you; where these Terms conflict with an open-source licence, that licence prevails for the component it covers.
+
+6. Privacy
+All processing runs on your computer. In offline-strict mode (the default) the application blocks every outbound network connection. Optional update checks and model downloads happen only when you turn them on in Settings.
+
+By clicking Agree / OK, you confirm that you have read, understood, and agree to abide by these Terms of Use.
+
+------------------------------------------------------------------------
+OPEN-SOURCE LICENCES
+
+VU3INI YourVoice includes VoiceStudio (https://github.com/debpalash/VoiceStudio), licensed under the
+GNU Affero General Public License v3.0. Its complete corresponding source code
+is installed in the "voicestudio" folder, and the licence text is in LICENSE.
+Every bundled library and model keeps its own licence; see Help > About >
+Credits after installation. The default OmniVoice model weights are licensed
+for non-commercial use only.

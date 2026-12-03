@@ -1,0 +1,10 @@
+build/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local build output
+build_log*.txt
+e2e_log.txt

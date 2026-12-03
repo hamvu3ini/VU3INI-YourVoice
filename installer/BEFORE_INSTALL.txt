@@ -1,0 +1,20 @@
+﻿VU3INI YourVoice — before you install
+
+Requirements
+  • Windows 10 (version 1809 or later) or Windows 11, 64-bit
+  • About 20 GB of free disk space
+  • 8 GB RAM minimum, 16 GB recommended
+  • Optional: an NVIDIA GeForce/RTX GPU with 4 GB+ VRAM and a recent driver.
+    Without one, everything runs on the CPU (slower, but complete).
+
+What gets installed
+  • The VU3INI YourVoice desktop application
+  • A private Python 3.11 runtime with PyTorch (CUDA 12.8 + CPU), FFmpeg and all libraries
+  • The VoiceStudio engine and its complete source code (AGPL-3.0)
+  • Default models: OmniVoice speech, Whisper large-v3-turbo and Whisper-tiny transcription
+
+Installation is per user and needs no administrator rights. Your voices,
+projects and settings are kept in your user profile, so reinstalling or
+upgrading keeps them.
+
+No internet connection is needed. The app works fully offline.

@@ -1,0 +1,6 @@
+# Packages the VU3INI YourVoice shell needs on top of VoiceStudio's locked set.
+# (psutil, huggingface_hub and the rest already come from VoiceStudio's uv.lock.)
+PySide6==6.8.3
+nvidia-ml-py>=12.560
+python-docx>=1.1
+pytest>=8.0
